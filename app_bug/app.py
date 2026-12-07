@@ -18,7 +18,7 @@ def line_progress(rows):
     for r in rows:
         line = r["Línea"]
         total[line] += 1
-        if r["Estado"].startswith("END"):
+        if r["Estado"] == "END aprobado":
             done[line] += 1
     return {l: round(100 * done[l] / total[l], 1) for l in sorted(total)}
 
