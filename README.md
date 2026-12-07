@@ -45,7 +45,7 @@ Desde la raíz del repositorio, con el entorno virtual activo:
 python -m enerxon_progress.cli
 ```
 
-Por ahora genera `errores.csv` en la raíz. El cálculo de `avance.csv` se agregará en la siguiente etapa.
+Genera `errores.csv` y `avance.csv` en la raíz del repositorio.
 
 ## Resultados
 
