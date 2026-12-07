@@ -19,6 +19,7 @@ En la carpeta del proyecto:
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+pip install -e .
 ```
 
 Si PowerShell bloquea la activación del entorno virtual, ejecuta primero:
@@ -38,7 +39,13 @@ En esta etapa, `pytest app_bug` debe fallar: el error de la mini aplicación tod
 
 ## Uso
 
-*Pendiente. Se completará cuando exista el punto de entrada de la CLI.*
+Desde la raíz del repositorio, con el entorno virtual activo:
+
+```powershell
+python -m enerxon_progress.cli
+```
+
+Por ahora genera `errores.csv` en la raíz. El cálculo de `avance.csv` se agregará en la siguiente etapa.
 
 ## Resultados
 
